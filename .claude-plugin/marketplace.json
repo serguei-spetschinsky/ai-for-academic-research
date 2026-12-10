@@ -1,0 +1,67 @@
+{
+  "name": "ai-for-academic-research",
+  "description": "Skills for researchers who work with AI: academic writing, an AI-use log, and a check for invented references.",
+  "owner": {
+    "name": "Sergueï Spetschinsky",
+    "url": "https://spetschinsky.com"
+  },
+  "plugins": [
+    {
+      "name": "academic-writing",
+      "source": "./skills/academic-writing",
+      "description": "Academic writing in the writer's own voice. Use when asked to correct, tighten, rewrite, translate or draft academic text: chapters, articles, abstracts, grant text, cover letters, reviewer replies.",
+      "version": "2.5",
+      "author": {
+        "name": "Sergueï Spetschinsky",
+        "url": "https://spetschinsky.com"
+      },
+      "homepage": "https://spetschinsky.com/library/downloads/",
+      "repository": "https://github.com/serguei-spetschinsky/ai-for-academic-research",
+      "license": "CC-BY-4.0",
+      "keywords": [
+        "research",
+        "academic",
+        "skills"
+      ],
+      "category": "research"
+    },
+    {
+      "name": "ai-log",
+      "source": "./skills/ai-log",
+      "description": "Keeps a log of how AI was used in a working session, one Markdown file per session, and drafts AI-use declarations from them. Use for an AI log, to log a session or log this, or to declare AI use.",
+      "version": "1.0",
+      "author": {
+        "name": "Sergueï Spetschinsky",
+        "url": "https://spetschinsky.com"
+      },
+      "homepage": "https://spetschinsky.com/library/downloads/",
+      "repository": "https://github.com/serguei-spetschinsky/ai-for-academic-research",
+      "license": "CC-BY-4.0 AND MIT",
+      "keywords": [
+        "research",
+        "academic",
+        "skills"
+      ],
+      "category": "research"
+    },
+    {
+      "name": "hallucination-check",
+      "source": "./skills/hallucination-check",
+      "description": "Checks AI-assisted text for hallucinated references and quotations: does each source exist, still stand and say what it is cited for; which are not in your list. Use to check citations or references.",
+      "version": "1.6",
+      "author": {
+        "name": "Sergueï Spetschinsky",
+        "url": "https://spetschinsky.com"
+      },
+      "homepage": "https://spetschinsky.com/library/downloads/",
+      "repository": "https://github.com/serguei-spetschinsky/ai-for-academic-research",
+      "license": "CC-BY-4.0 AND MIT",
+      "keywords": [
+        "research",
+        "academic",
+        "skills"
+      ],
+      "category": "research"
+    }
+  ]
+}

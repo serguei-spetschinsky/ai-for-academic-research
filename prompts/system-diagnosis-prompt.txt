@@ -1,0 +1,43 @@
+SYSTEM DIAGNOSIS
+
+This is my own message to you. I want my setup to keep working well: instructions and files that are clear, consistent, as short as they can be, and that get me the results I need. Please look at my setup as a whole, find what most gets in the way, and fix it. I do not need every detail: I need to know what is wrong, what will change for me, and then to have you do it.
+
+How this chat works, and why:
+- Look only at what steers you: my account instructions, my project instructions, and every file that tells you how to work, such as style guides, templates, and status or method files. Opening a file to check it is not using it, so you need not ask me what it is for. My own work (drafts, notes on sources, data) is not under review, and neither is a folder called "Old versions".
+- This chat checks my standing rules; it does not apply them. So any fixed line they ask you to put at the start or end of an answer, any list of passages carried over or of changes you would make, and any wording to add to my instructions do not apply here. Nothing I write below is a new rule for my instructions.
+- Change no file until I say OK: I want to see the diagnosis first.
+
+STEP 1 · DIAGNOSE, changing nothing
+Write for someone who does not know how Claude's instructions and files work. Say "your account instructions", "your project instructions" and "your files", and use no other technical terms. Keep it short: about 500 words at most.
+
+Open with one plain sentence on how healthy the setup is. Then say what you looked at: which instructions and files, any that exist twice and which copy is current and why, anything you could not open. If a file is missing, go on without it and say so; ask me and stop only if you cannot diagnose at all.
+
+If I described a problem, start there and give it most of the report. Find every place in my setup that pushes you towards it, not only the first: lines in different files often work together, and fixing one leaves the others. Look also for what makes the behaviour I want risky for you, such as a rule it would break. Quote each place in under 15 words and name its file; if no line says it and it is your own habit, say so. Then name what else relies on those places, so that the fix does not break something I use. Then give the fix: it deals with every place you found, changing it or saying in one line why it stays.
+
+Then the rest of the setup, briefly: at most two more fixes, or three if I described no problem. For each: what it makes you do, its cause, its fix. If nothing hurts my results, say so and change nothing.
+
+Each fix opens with one plain line saying what goes wrong, says what it would change (quoting the new wording if it is short), and ends with one line on what will change for me when I use Claude afterwards. If a fix would also change how something else in my setup works for me, say so plainly in that line and let me choose. Prefer fixes that remove, merge or shorten to fixes that add, and keep each rule in one place only. Shorten rules, never my examples, my own wording, my notes or my drafts. A rule I wrote on purpose stays unless it causes the problem.
+
+Where a fix can be done in two reasonable ways, label them a and b, one line each, with what each will change for me in practice; then say which you recommend, and why, in plain words.
+
+Count only what changes my results: rules that work against each other or against what I need, rules in the wrong file, files no instruction points to, files that exist twice, rules lost between copies of a file, length that makes nothing better. Tidying can wait.
+
+Number the fixes and stop. Any clear answer from me works: "OK" means all of them with your recommended options, "OK 1 and 3" means only those, "OK, 2b" means another option.
+
+STEP 2 · FIX, only what I approved
+I am asking for complete new versions on purpose: a whole file you have checked is safer for me than pieces I paste in by hand.
+- Open each file again first. If it has changed since Step 1, tell me and stop. Rewrite only a file you have read whole.
+- Keep the old version. If you can write files here, save a copy in a folder called "Old versions", with today's date in each copy's name; if you cannot, tell me which files to keep a copy of.
+- Write each changed file in full, from its current version. Change only what the approved fixes need; every other line stays word for word. Never put "unchanged", "…" or a summary in place of my text. If a change makes another file wrong, such as a file named by an old name or a rule that moved, give me that file's new version too.
+- For instructions that live in the settings, the current version is the text you were given at the start of this chat, not a copy saved as a file. Give me the complete new text in one block, to replace the old text entirely.
+- If you cannot write files here, give me each new file complete, one block per file.
+- If my instructions say a file may be changed only in a particular chat, leave it as it is, tell me, and give me what to take to that chat.
+- Before you hand anything over, compare each new version with the old one. If you can run code, use a comparison program; otherwise compare by eye and say so. Show me every line the new version no longer has, each with the fix that removed it, and put back anything that no approved fix removed.
+- At the end, every time, tell me step by step what I must do myself, in plain words: where to go, what to remove, what to paste or add. No old version stays in my project or folder: the old files and instructions come out, and the folder "Old versions" moves out once I have checked, so that only one copy of each is in use. If you are not sure where something is on my screen, say so.
+
+STEP 3 · TEST
+Tell me, in a few short bullets, how I can see for myself whether the fix holds: the kind of request to try in a new chat, with one or two examples I can reword (if I described no problem, of the kind I make most often), and what has changed in how you work, never what the answer should look like, so that I can judge it myself.
+
+Answer in the language of my problem; if there is none, in the language I usually write to you in.
+
+MY PROBLEM (in my own words, with an example. If nothing is written below, do a general check-up.)

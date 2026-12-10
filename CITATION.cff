@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite them as below."
+title: "AI for Academic Research: skills, prompts and handouts for researchers who work with AI"
+type: software
+authors:
+  - given-names: "Sergueï"
+    family-names: "Spetschinsky"
+    website: "https://spetschinsky.com"
+version: "2026.12.10"
+date-released: "2026-12-10"
+license: [CC-BY-4.0, MIT]
+repository-code: "https://github.com/serguei-spetschinsky/ai-for-academic-research"
+url: "https://spetschinsky.com/library/"
+keywords:
+  - AI for research
+  - academic writing
+  - Claude skills
+  - prompts
+  - research integrity
