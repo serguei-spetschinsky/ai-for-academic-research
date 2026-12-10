@@ -1,5 +1,7 @@
 # AI for Academic Research
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25072675.svg)](https://doi.org/10.5281/zenodo.25072675)
+
 Tools I have built for researchers who work with AI: three skills for Claude, four prompts and three handouts. They are free, and you may share and adapt them under the licences below.
 
 Each one also has its page in the Library of my website, [spetschinsky.com](https://spetschinsky.com/library/).
@@ -54,7 +56,9 @@ The texts, meaning the skills' instructions, the prompts and the handouts, are u
 
 GitHub's "Cite this repository" button, in the right-hand column, gives the reference in APA and BibTeX from [CITATION.cff](CITATION.cff). In short:
 
-Spetschinsky, S. (2026). *AI for Academic Research* (version 2026.12.10). https://github.com/serguei-spetschinsky/ai-for-academic-research
+Spetschinsky, S. (2026). *AI for Academic Research* (version 2026.12.10). Zenodo. https://doi.org/10.5281/zenodo.25072675
+
+This DOI always leads to the newest version. Each release also has its own DOI, listed on [Zenodo](https://doi.org/10.5281/zenodo.25072675).
 
 ## About
 
