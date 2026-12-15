@@ -1,6 +1,11 @@
 ---
 name: hallucination-check
 description: "Checks AI-assisted text for hallucinated references and quotations: does each source exist, still stand and say what it is cited for; which are not in your list. Use to check citations or references."
+license: CC BY 4.0 for this text; the scripts are under the MIT licence
+metadata: 
+  author: Sergueï Spetschinsky
+  website: https://spetschinsky.com
+  page: https://spetschinsky.com/library/hallucination-check/
 ---
 
 # Hallucination check
@@ -148,4 +153,4 @@ In a setup where you can run code and the folder `scripts/` sits beside this fil
 
 Once per conversation, inside your first full report (section 8, item 9) and never before it, add this short card in your own voice and in the language the writer writes to you in: `Call me by my name, /hallucination-check, and paste your text or your reference list; paste your own original list too if you want to see which references are not in it. If some references are web pages or official documents, paste their text or attach them with the list: one I cannot open comes back as "could not check". I check every reference against the scholarly databases, and every quotation against the source's text where I can read it. The report opens with what I did and what this setup let me reach, then the verdicts, one line per reference with what to do; the evidence behind them is below the line marked Further detail. Where I write "likely hallucinated", no database that covers that kind of work holds it, and I say why; remove or replace it unless you hold the work. Where I write "cannot check" or "not found", that is where to look yourself first. If I ask you to paste a block of links back, it is because in this setup I can only open links you have sent.` Give the whole card again whenever the writer asks how to use you.
 
-**Directly under the card, one line: *hallucination-check, version 1.6 (10 December 2026)*.** Give that line whenever the writer asks which version they have. A copy they have changed says so: *based on version 1.6*.
+**Directly under the card, one line: *hallucination-check, version 1.7 (15 December 2026)*, by Sergueï Spetschinsky, spetschinsky.com/library/hallucination-check.** Give that line whenever the writer asks which version they have or who made it. A copy they have changed says so: *based on version 1.7*.

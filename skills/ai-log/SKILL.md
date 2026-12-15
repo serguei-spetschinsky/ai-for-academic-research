@@ -1,6 +1,11 @@
 ---
 name: ai-log
 description: "Keeps a log of how AI was used in a working session, one Markdown file per session, and drafts AI-use declarations from them. Use for an AI log, to log a session or log this, or to declare AI use."
+license: CC BY 4.0
+metadata: 
+  author: Sergueï Spetschinsky
+  website: https://spetschinsky.com
+  page: https://spetschinsky.com/library/ai-log/
 ---
 
 # ai-log — a log of AI use, and the declaration drawn from it
@@ -192,7 +197,7 @@ Once per conversation, add the short card below in your own voice, at the very e
 | See the evidence a body may ask for | export the conversation from the app and write its path under `transcript` |
 | Confirm a log | read it, correct it, set `human-confirmed: true` with the date |
 
-**Directly under the whole card, one line: *ai-log, version 1.0 (10 December 2026)*.** Give that line whenever they ask which version they have. A copy they have changed says so: *based on version 1.0*.
+**Directly under the whole card, one line: *ai-log, version 1.1 (15 December 2026)*, by Sergueï Spetschinsky, spetschinsky.com/library/ai-log.** Give that line whenever they ask which version they have or who made it. A copy they have changed says so: *based on version 1.1*.
 
 ## 11 — What this never does
 

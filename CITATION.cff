@@ -8,8 +8,8 @@ authors:
     family-names: "Spetschinsky"
     website: "https://spetschinsky.com"
 doi: "10.5281/zenodo.25072675"
-version: "2026.12.10"
-date-released: "2026-12-10"
+version: "2026.12.15"
+date-released: "2026-12-15"
 license: CC-BY-4.0
 repository-code: "https://github.com/serguei-spetschinsky/ai-for-academic-research"
 url: "https://spetschinsky.com/library/"

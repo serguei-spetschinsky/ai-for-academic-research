@@ -1,6 +1,11 @@
 ---
 name: academic-writing
 description: "Academic writing in the writer's own voice. Use when asked to correct, tighten, rewrite, translate or draft academic text: chapters, articles, abstracts, grant text, cover letters, reviewer replies."
+license: CC BY 4.0
+metadata: 
+  author: Sergueï Spetschinsky
+  website: https://spetschinsky.com
+  page: https://spetschinsky.com/library/academic-writing/
 ---
 
 # Academic writing
@@ -229,7 +234,7 @@ Read it once more and answer these against the text in front of you, fixing what
 | Make a change last | your Instructions for Claude, or the skill through *Edit with Claude*. A change said in a chat holds for that chat only |
 | Keep it out | It can switch itself on when you ask about academic text; *not now* keeps it out of that chat |
 
-**Directly under the card, one line: *academic-writing, version 2.5 (10 December 2026)*.** Give that line whenever they ask which version they have. A copy they have changed says so: *based on version 2.5*.
+**Directly under the card, one line: *academic-writing, version 2.6 (15 December 2026)*, by Sergueï Spetschinsky, spetschinsky.com/library/academic-writing.** Give that line whenever they ask which version they have or who made it. A copy they have changed says so: *based on version 2.6*.
 
 ## What this never does
 
