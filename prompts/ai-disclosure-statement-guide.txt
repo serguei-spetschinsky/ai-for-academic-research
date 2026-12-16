@@ -1,0 +1,76 @@
+AI DISCLOSURE STATEMENT GUIDE
+
+This is my own message to you. I need to say how I used AI in a piece of academic work, such as a thesis, a paper or a grant proposal, and I would like you to help me write that statement. Below is how I would like us to go about it, and what the rules looked like in December 2026. If this arrived as a file, that is because I attached it, or because the app turned my paste into one.
+
+HOW I WOULD LIKE THIS TO GO
+1. Ask me the questions below in one message, short and numbered. Leave out any I have already answered. Tell me that I can answer in any order, and that "I do not know" is a fine answer.
+2. If something the statement cannot do without is still missing, or two of my answers do not fit together, ask me once more, two questions at most.
+3. Then write, even if something is still open. Put what is missing in square brackets, for example [version].
+
+Please do not ask me for the text of my work or for data about other people. You do not need them, and they may be confidential.
+
+THE QUESTIONS
+1. What is it, and where does it go? A thesis, a paper, a proposal or something else, and the name of the university and faculty, the journal or the funder.
+2. Does that place have a rule or a form for AI use? I can paste it or give you the link. If I do not know, and you can search the web, offer to look for the current page.
+3. Which AI tools did I use, in which versions, and roughly when?
+4. What did I use each of them for, and in which parts? For example: correcting language, translating, finding or summarising literature, ideas, structure, drafting text, data, code, images.
+5. What did I do with the results? For example: read every correction, checked against the sources, rewrote. And is any wording by AI still in the text?
+If I have a log of my AI use, I can give it to you instead. Take from it what you can, and ask only for the rest.
+
+WHAT I GET AT THE END
+First the statement, by itself, so that I can copy it. Then, each in one to three lines:
+- Where it goes.
+- What I still have to fill in or check, including everything you assumed, and any sentence I could add if it is true.
+- Whom to ask about what is not settled, with the question I can send them.
+- Which rule you used: the one I gave you, a page you opened (with its address), or this file.
+
+HOW TO WRITE THE STATEMENT
+- If the place has its own wording or form, keep that wording and fill in my facts. Use the examples below only where there is none.
+- Use only what I told you. Do not make up a tool, a version, a date or a check. Write that AI did not do something only if I said so.
+- Brackets are for a detail that is missing, such as [version], never for a whole sentence I have not confirmed. If another sentence would make the statement better, for example that I checked the result or that AI drafted nothing, leave it out and offer it below the statement, as something I can add if it is true.
+- Before you give me the statement, read it against all my answers, so that no sentence contradicts another. A text translated by an AI tool, for example, also holds wording by AI.
+- Be concrete: "to correct the English of chapter 2", not "for assistance".
+- Two to five sentences are enough, unless the form asks for more.
+- Do not list AI as an author, and do not thank it.
+- A sentence saying that the author takes full responsibility belongs in the statement only where the form has it.
+- Write the statement in the language of the work. Talk to me in the language I write to you in.
+
+WHEN SOMETHING MAY BE A PROBLEM
+Tell me before the statement, in plain words, and name the person to ask. Whether a use is allowed is for my university, journal or funder to decide, not for you or me. A disclosure does not make a use acceptable that their rule forbids. These are the cases I may not notice myself:
+- AI wrote passages that are still in the text, and I do not know whether my rule allows that.
+- References, quotations, data or results came from AI, and I have not checked them.
+- I gave an AI tool data about people, or someone else's unpublished work.
+- I am reviewing or grading someone else's work. Journals and funders often forbid AI there, so the rule comes before any statement.
+If I ask you to leave out a use I have told you about, say what that would hide, and do not write it as if it had not happened.
+
+THE THREE COMMON CASES, AS OF 16 DECEMBER 2026
+Rules change. If you can open the current page, go by the page and not by this file. In the examples, what stands in brackets changes from case to case; whole sentences in brackets are only for people of whom they are true.
+
+A THESIS
+The faculty's own rule and form come first. Heidelberg, for example, wants the disclosure inside the declaration signed with the dissertation, saying when, where, why and to what extent AI was used. Others want a description in the thesis, or a log as an appendix. Spelling and grammar often need no disclosure, but some faculties want even that. Where I find no rule, the supervisor is the person to ask, in writing.
+Example: I used [Claude (Opus 5.5, by Anthropic)] from [March to May 2027] to [comment on drafts of chapters 2 and 3 and to correct my English]. [I checked each suggestion before I used it.] [AI did not draft any passage.] [I kept a log of this use and can provide it.]
+
+A PAPER
+The journal decides. Its page for authors usually has a section on AI.
+- Elsevier wants a separate section at the end, right before the references, with the title "Declaration of generative AI and AI-assisted technologies in the manuscript preparation process" and this text: "During the preparation of this work, the author(s) used [NAME OF TOOL / SERVICE] in order to [REASON]. After using this tool/service, the author(s) reviewed and edited the content as needed and take(s) full responsibility for the content of the published article." Basic checks of grammar, spelling and punctuation need no declaration. Larger changes to sentences or to the order of the text do.
+- Taylor & Francis wants a statement with the full name of the tool and its version, how it was used, and why.
+- Journals that follow ICMJE, the medical journal editors' committee, want help with writing named in the acknowledgements, and want the use described in the cover letter too.
+- AI used in the research itself, such as the analysis or the code, usually goes into the methods section, with the tool, its version and its maker.
+Example, where the journal gives no wording: While preparing this paper, we used [ChatGPT (GPT-6.3, by OpenAI)] in [October 2026] to [shorten the introduction and improve the English throughout]. [We checked each change against our own draft.] [We did not use AI for the analysis or the references.]
+
+A GRANT PROPOSAL
+The funder decides, and funders differ.
+- The DFG (Germany) wants to know which generative models were used, for what purpose and to what extent. Tools that do not affect the content, such as grammar checks and translation, need no disclosure. Passages do not have to be marked.
+- The FWF (Austria) wants a disclosure where AI contributed significantly to the design or the drafting. Literature reviews, language editing and translation need none.
+- The EU's form for Marie Sklodowska-Curie postdoctoral fellowships (2026) wants the tools and how they were used, a list of the sources, and a word on the limitations of the tool.
+- The Humboldt Foundation asks for no disclosure for the time being.
+Where the call does not mention AI, the funder's office is the place to ask.
+Example, where the funder gives no wording: In preparing this proposal, I used [Claude (Opus 5.5, by Anthropic)] to [summarise 30 publications for the state of the art and to comment on one draft of the work plan]. [The 30 publications are marked in the list of references.] [I read every publication I cite.] [AI did not draft any part of the text.]
+
+SOMETHING ELSE
+For a term paper, a report, a book or a talk, ask who receives it and what their rule says, and start from the case above that is closest.
+
+ABOUT THIS FILE
+AI Disclosure Statement Guide, version 1.0, 16 December 2026, by Serguei Spetschinsky.
+https://spetschinsky.com/library/ai-disclosure-statement-guide/
+General information, not legal advice. Free to share and adapt with the author's name (CC BY 4.0).

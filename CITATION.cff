@@ -1,15 +1,15 @@
 cff-version: 1.2.0
 message: "If you use these materials, please cite them as below."
 title: "AI for Academic Research: skills, prompts and handouts for researchers who work with AI"
-abstract: "Tools for researchers who work with AI: three Claude skills (academic-writing, ai-log, hallucination-check), four prompts (System Prompt Creation, Reviewer Project Instructions Creation, System Diagnosis, Project Builder) and three handouts (Connectors for Claude, Ten Tips for Writing with AI, AI, Research Integrity and Data Safety). The texts are under CC BY 4.0, the skills' scripts under MIT. More on each item: https://spetschinsky.com/library/"
+abstract: "Tools for researchers who work with AI: three Claude skills (academic-writing, ai-log, hallucination-check), four prompts (System Prompt Creation, Reviewer Project Instructions Creation, System Diagnosis, Project Builder), a guide for any AI tool (AI Disclosure Statement Guide) and three handouts (Connectors for Claude, Ten Tips for Writing with AI, AI, Research Integrity and Data Safety). The texts are under CC BY 4.0, the skills' scripts under MIT. More on each item: https://spetschinsky.com/library/"
 type: software
 authors:
   - given-names: "Sergueï"
     family-names: "Spetschinsky"
     website: "https://spetschinsky.com"
 doi: "10.5281/zenodo.25072675"
-version: "2026.12.15"
-date-released: "2026-12-15"
+version: "2026.12.16"
+date-released: "2026-12-16"
 license: CC-BY-4.0
 repository-code: "https://github.com/serguei-spetschinsky/ai-for-academic-research"
 url: "https://spetschinsky.com/library/"

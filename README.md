@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25072675.svg)](https://doi.org/10.5281/zenodo.25072675)
 
-Tools I have built for researchers who work with AI: three skills for Claude, four prompts and three handouts. They are free, and you may share and adapt them under the licences below.
+Tools I have built for researchers who work with AI: three skills and four prompts for Claude, a guide for any AI tool and three handouts. They are free, and you may share and adapt them under the licences below.
 
 Each one also has its page in the Library of my website, [spetschinsky.com](https://spetschinsky.com/library/).
 
@@ -22,6 +22,10 @@ Each prompt is a text you paste into Claude. Use the model named beside it, the 
 - **[Reviewer Project Instructions Creation Prompt](prompts/reviewer-project-instructions-creation-prompt.txt)** builds a reviewer, a project whose instructions make Claude read your drafts the way one particular reader would, so that you hear that reader's critique before they see anything. *Version 2.2 · built and tested on Opus, effort medium.*
 - **[System Diagnosis Prompt](prompts/system-diagnosis-prompt.txt)** looks at your account instructions, your project instructions and the files that tell Claude how to work, finds what most gets in the way, and fixes it once you say OK. [How to use it](prompts/system-diagnosis-how-to-use.md). *Version 1.1 · built and tested on Opus.*
 - **Project Builder** sets up your other projects: describe some work in a sentence, and it writes the new project's name, its instructions, what to do with your documents and how to start. Create a project, paste [the instructions](prompts/project-builder-instructions.txt) into its instructions and add [the context file](prompts/project-builder-context-file.txt) to its files. *Version 3.4 · built and tested on Opus, effort medium.*
+
+## For any AI tool
+
+- **[AI Disclosure Statement Guide](prompts/ai-disclosure-statement-guide.txt)** is a file for your AI tool. It asks you a few questions about how you used AI, then drafts the disclosure statement for your thesis, paper or grant proposal. Open a new chat in ChatGPT, Claude, Gemini or the tool you use, and attach the file or paste its text. Before you submit, check the current page of your journal, your funder or your university, because the rules change. [Read more](https://spetschinsky.com/library/ai-disclosure-statement-guide/). *Version 1.0, 16 December 2026.*
 
 ## Handouts
 
@@ -50,13 +54,13 @@ The earlier versions of the skills are kept in [downloads/versions/](downloads/v
 
 ## Licence
 
-The texts, meaning the skills' instructions, the prompts and the handouts, are under [Creative Commons Attribution 4.0](LICENSE): you may share and adapt them, commercially too, as long as you credit me and link the licence. The skills' scripts are under the [MIT licence](LICENSE-CODE). The reference checker in hallucination-check adapts [ref-verify](https://github.com/Moonweave-Research/ref-verify), published under the MIT licence; its notice is kept at the head of the script.
+The texts, meaning the skills' instructions, the prompts, the guide and the handouts, are under [Creative Commons Attribution 4.0](LICENSE): you may share and adapt them, commercially too, as long as you credit me and link the licence. The skills' scripts are under the [MIT licence](LICENSE-CODE). The reference checker in hallucination-check adapts [ref-verify](https://github.com/Moonweave-Research/ref-verify), published under the MIT licence; its notice is kept at the head of the script.
 
 ## How to cite
 
 GitHub's "Cite this repository" button, in the right-hand column, gives the reference in APA and BibTeX from [CITATION.cff](CITATION.cff). In short:
 
-Spetschinsky, S. (2026). *AI for Academic Research* (version 2026.12.15). Zenodo. https://doi.org/10.5281/zenodo.25072675
+Spetschinsky, S. (2026). *AI for Academic Research* (version 2026.12.16). Zenodo. https://doi.org/10.5281/zenodo.25072675
 
 This DOI always leads to the newest version. Each release also has its own DOI, listed on [Zenodo](https://doi.org/10.5281/zenodo.25072675).
 
